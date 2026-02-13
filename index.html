@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#4285f4">
+  <title>LT App</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+
+  <!-- Login Page -->
+  <div id="login-page" class="page">
+    <div class="login-container">
+      <div class="logo-section">
+        <div class="app-logo">LT</div>
+        <h1>Welcome to LT</h1>
+        <p class="tagline">Sign in to get started</p>
+      </div>
+      <div class="login-section">
+        <div id="g_id_onload"
+          data-client_id="YOUR_GOOGLE_CLIENT_ID"
+          data-context="signin"
+          data-ux_mode="popup"
+          data-callback="handleGoogleSignIn"
+          data-auto_prompt="false">
+        </div>
+        <div class="g_id_signin"
+          data-type="standard"
+          data-shape="pill"
+          data-theme="outline"
+          data-text="signin_with"
+          data-size="large"
+          data-logo_alignment="left">
+        </div>
+        <p class="login-hint">Use your Google account to sign in</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Welcome Page -->
+  <div id="welcome-page" class="page hidden">
+    <header class="app-header">
+      <h2>LT</h2>
+      <button id="logout-btn" class="logout-btn">Sign Out</button>
+    </header>
+    <main class="welcome-container">
+      <div class="user-profile">
+        <img id="user-avatar" class="avatar" src="" alt="User avatar">
+        <h1 id="user-greeting">Welcome!</h1>
+        <p id="user-email" class="user-email"></p>
+      </div>
+      <div class="welcome-content">
+        <div class="card">
+          <h3>You're all set</h3>
+          <p>You have successfully signed in with your Google account. Start exploring the app.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <span class="feature-icon">&#128202;</span>
+            <span class="feature-label">Dashboard</span>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">&#128221;</span>
+            <span class="feature-label">Notes</span>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">&#9881;</span>
+            <span class="feature-label">Settings</span>
+          </div>
+          <div class="feature-card">
+            <span class="feature-icon">&#128100;</span>
+            <span class="feature-label">Profile</span>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
